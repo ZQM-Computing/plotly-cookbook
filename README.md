@@ -27,6 +27,10 @@ A **Plotly cookbook** — interactive charts and geo charts from Python. Install
 
 Python developers who publish interactive charts, including map-based ones.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 Fleet paths and versions below are a historical snapshot from the Oct 2026 creation wave; verify against the current fleet before use.
